@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Splatoon 4 — Weapon Class Reference</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#0a1628;color:#e0e8f0;padding:20px;max-width:800px;margin:0 auto}
+h1{color:#ff6b6b;margin-bottom:4px}.sub{color:#4a6a8a;font-size:13px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.card{background:#0f1f35;border:1px solid#1a2a40;border-radius:10px;padding:16px}
+.card h3{color:#ff6b6b;margin-bottom:4px;font-size:15px}
+.card .sub{color:#4a6a8a;font-size:11px;margin-bottom:8px}
+.card .stat{font-size:12px;color:#8ab4d8;margin:2px 0}
+.card .stat span{color:#ffd700}a{color:#ff6b6b}
+</style></head><body>
+<h1>Splatoon 4 — Weapon Classes</h1><p class="sub">Quick reference. Full guide: <a href="https://splatoon4guide.com">splatoon4guide.com</a></p>
+<div class="grid" id="grid"></div>
+<script>
+const classes=[{n:"Splattershot",sub:"Shooter",range:"Medium",fire:"Auto",special:"Trizooka",ink:"Average",desc:"All-rounder. Good at everything, best at nothing. The training wheels that never come off."}, {n:"Splat Roller",sub:"Roller",range:"Short",fire:"Flick",special:"Big Bubbler",ink:"High",desc:"One-shot flick kills. Paint coverage monster. Slow swing, so miss and you're dead."}, {n:"Splat Charger",sub:"Charger",range:"Long",fire:"Charge",special:"Ink Vac",ink:"Low",desc:"One-shot from across the map if you can aim. If not, you're a lighthouse."}, {n:"Slosher",sub:"Slosher",range:"Medium",fire:"Arc",special:"Triple Inkstrike",ink:"High",desc:"Hits over walls. Good on vertical maps. Bucket physics are surprisingly deep."}, {n:"Splat Dualies",sub:"Dualie",range:"Medium",fire:"Auto",special:"Crab Tank",ink:"Average",desc:"Dodge roll after every burst. High skill ceiling. Good for aggressive flankers."}, {n:"Splatling",sub:"Splatling",range:"Long",fire:"Spin",special:"Booyah Bomb",ink:"Average",desc:"Minigun vibes. Hold to charge, release to fire. Zone control monster."}, {n:"Splat Brella",sub:"Brella",range:"Medium",fire:"Shot",special:"Ink Storm",ink:"Low",desc:"Shield that tanks damage then launches. Support/tank hybrid. Underrated."}, {n:"Splatana",sub:"Splatana",range:"Short",fire:"Slash",special:"Zipcaster",ink:"Average",desc:"Melee sword. Charged slash one-shots. Fastest time-to-kill, highest risk."}];
+document.getElementById('grid').innerHTML=classes.map(c=>`<div class="card"><h3>${c.n}</h3><div class="sub">${c.sub}</div><div class="stat">Range: <span>${c.range}</span></div><div class="stat">Fire: <span>${c.fire}</span></div><div class="stat">Special: <span>${c.special}</span></div><div class="stat">Ink: <span>${c.ink}</span></div><p style="color:#6a8aaa;font-size:11px;margin-top:6px">${c.desc}</p></div>`).join('');
+</script></body></html>
